@@ -11,6 +11,16 @@ body {
 
 }
 
+.Login_Sign-Up {
+  position: absolute;
+  background-color: yellow;
+  right: 4px;
+  padding: 10px;
+  margin: 3px;
+  z-index: 100;
+  cursor: pointer;
+}
+
 /* HEAD */
 .head {
     display: flex;
@@ -18,12 +28,15 @@ body {
     width: 100%;
     padding: 20px 20px;
     justify-content: space-between;
+    position: relative;
 }
 .heading {
+    position : relative;
     font-size: 32px;
-    font-family: 'Roboto',sans-serif;
+    font-family:'Roboto',sans-serif;
     margin: 0 auto;
     font-weight: bold;
+    height : 40px;
     color: azure;
 }
 .chef {
@@ -84,6 +97,141 @@ body {
     padding:80px 40px 80px 40px;
     gap: 30px;
     width: 100%;
+}
+
+.login_box {
+  display : none;
+  font-size: 1.2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 3000;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.close_button {
+  text-align: center;
+  position:absolute;
+  height:20px;
+  width:20px;
+  right:2px;
+  top:2px;
+  background-color: red;
+  border-radius:10px
+}
+.login_heading {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login_info {
+  position:relative;
+  font-size: 16px;
+  display: flex;            /* flexbox layout */
+  flex-direction: column;   /* stack items vertically */
+  gap: 15px;                /* spacing between fields */
+  background-color: aqua;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 90%;
+}
+
+.login_info input[type="text"],
+.login_info input[type="password"] {
+  width: 100%;              /* full width inside box */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login_info input[type="submit"] {
+  background-color: #0077cc;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login_info input[type="submit"]:hover {
+  background-color: #005fa3; 
+}
+
+a:hover {
+  color: #0077cc;
+}
+
+#sign-up_transition {
+  background-color: #0077cc;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup_box {
+  display : none;
+  font-size: 1.2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 3000;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.heading {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.signup-info {
+  position:relative;
+  font-size: 16px;
+  display: flex;            /* flexbox layout */
+  flex-direction: column;   /* stack items vertically */
+  gap: 15px;                /* spacing between fields */
+  background-color: aqua;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 90%;
+}
+
+.signup-info input[type="text"],
+.signup-info input[type = "email"],
+.signup-info input[type="password"] {
+  width: 100%;              /* full width inside box */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.signup-info input[type="button"] {
+  background-color: #0077cc;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup-info input[type="button"]:hover {
+  background-color: #005fa3; /* hover effect */
+}
+
+a:hover {
+  color: #0077cc;
 }
 
 /*add-button*/
