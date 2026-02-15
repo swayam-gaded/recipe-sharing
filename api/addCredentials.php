@@ -11,7 +11,7 @@
   $hash = password_hash($password,PASSWORD_DEFAULT);
 
   $stmt = $conn->prepare("INSERT INTO login_credentials (Email_ID, Username, Password) VALUES(?,?,?)");
-  $stmt->bind_param("sss",$email_id,$username,$hash);
+  $stmt->bind_param("sss",$email_id,$username,$password);
 
   if($stmt->execute()) {
     header("Content-Type: application/json");
